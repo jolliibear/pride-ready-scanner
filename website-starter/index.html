@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pride Ready Scanner — Tourism</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Noto Sans Thai",sans-serif;color:#20202b;background:#f7f4f1}
+*{box-sizing:border-box}body{margin:0}header{display:flex;justify-content:space-between;align-items:center;padding:18px max(20px,calc((100vw - 1040px)/2));background:white;border-bottom:1px solid #e8e1e4}
+.brand{font-weight:900;letter-spacing:-.05em;font-size:23px}select,button,textarea,input{font:inherit}select{padding:10px;border:1px solid #ccc;border-radius:10px;background:white}
+main{max-width:1040px;margin:auto;padding:50px 20px}h1{font-size:clamp(42px,8vw,80px);line-height:1.02;letter-spacing:-.065em;margin:0 0 20px}
+.highlight{background:linear-gradient(95deg,#e6397c,#f88c34,#26a7ac,#7350e5);color:transparent;background-clip:text}
+.lead{font-size:20px;max-width:640px;line-height:1.6}section{background:white;border:1px solid #e9e3e6;border-radius:24px;padding:28px;margin-top:30px}
+label{display:block;font-weight:700;margin:16px 0 8px}textarea,input{width:100%;border:1px solid #cfc9d0;border-radius:12px;padding:14px}textarea{min-height:140px;resize:vertical}
+button{border:0;background:#1e1d29;color:white;padding:14px 24px;border-radius:100px;cursor:pointer;font-weight:700}button:focus-visible,select:focus-visible{outline:3px solid #e6397c}
+.note{font-size:13px;color:#68636e;margin-top:14px}.result{white-space:pre-wrap;background:#f6f3fb;padding:18px;border-radius:14px;margin-top:16px}
+</style></head><body>
+<header><div class="brand">PRIDE READY <span class="highlight">/</span> SCANNER</div><select id="language" aria-label="Language"><option value="th">ไทย</option><option value="en">English</option><option value="zh-CN">简体中文</option><option value="ja">日本語</option></select></header>
+<main><h1>PRIDE READY<br><span class="highlight">TO WELCOME?</span></h1><p class="lead" data-i="intro"></p>
+<section><h2 data-i="reviewTitle"></h2><p data-i="reviewHelp"></p><label for="business" data-i="businessLabel"></label><input id="business" maxlength="150" autocomplete="organization">
+<label for="source" data-i="sourceLabel"></label><textarea id="source" maxlength="20000"></textarea>
+<p class="note" data-i="privacy"></p><button id="prepare" data-i="prepare"></button><div id="output" class="result" role="status" hidden></div></section>
+<p class="note" data-i="boundary"></p></main>
+<script>
+const dict={
+th:{intro:"ตรวจความพร้อมธุรกิจท่องเที่ยวในการต้อนรับนักเดินทาง LGBTQ+ เริ่มจากข้อมูลและหลักฐานที่คุณมี",reviewTitle:"เริ่มจากหลักฐานของคุณ",reviewHelp:"วางข้อความจากเว็บไซต์ นโยบาย หรือขั้นตอนบริการ เพื่อเตรียมคำขอประเมินสำหรับ AI ที่คุณใช้อยู่",businessLabel:"ชื่อกิจการ",sourceLabel:"ข้อความหรือหลักฐานที่ต้องการตรวจ",privacy:"ข้อมูลที่กรอกอยู่ในหน้านี้เท่านั้นจนกว่าคุณจะเลือกคัดลอก ไม่มีการส่งไปยังเซิร์ฟเวอร์",prepare:"เตรียมคำขอสำหรับ AI",boundary:"เครื่องมือนี้เตรียมคำขอ ไม่ได้ประเมินหรือออกใบรับรองอัตโนมัติ",missing:"กรุณาระบุชื่อกิจการและหลักฐานก่อน",ready:"เตรียมคำขอแล้ว — คัดลอกข้อความนี้ไปยัง AI ที่ติดตั้ง Pride Ready Scanner",copy:"คัดลอกคำขอ"},
+en:{intro:"Review how your tourism business welcomes LGBTQ+ travellers, starting with the evidence you already have.",reviewTitle:"Start with your evidence",reviewHelp:"Paste a website excerpt, policy or service procedure to prepare a review request for your existing AI.",businessLabel:"Business name",sourceLabel:"Source text or evidence",privacy:"Entries stay on this page until you choose to copy them. Nothing is sent to a server.",prepare:"Prepare AI review",boundary:"This prepares a request; it does not perform an audit or issue certification.",missing:"Enter a business name and source text first.",ready:"Request prepared — copy it into an AI with Pride Ready Scanner installed.",copy:"Copy request"},
+"zh-CN":{intro:"从现有证据开始，检查旅游企业接待 LGBTQ+ 旅客的服务准备情况。",reviewTitle:"从证据开始",reviewHelp:"粘贴网站内容、政策或服务流程，为您使用的 AI 准备评估请求。",businessLabel:"企业名称",sourceLabel:"资料或证据文本",privacy:"内容仅保留在此页面，除非您主动复制；不会发送到服务器。",prepare:"准备 AI 评估请求",boundary:"本工具仅准备请求，不进行自动审核或认证。",missing:"请先填写企业名称和资料。",ready:"请求已准备好，请复制到已安装 Pride Ready Scanner 的 AI。",copy:"复制请求"},
+ja:{intro:"既存の根拠資料を使い、LGBTQ+旅行者を迎える観光事業者の対応状況を確認します。",reviewTitle:"根拠資料から始める",reviewHelp:"ウェブサイトの文章、方針、サービス手順を貼り付け、利用中のAI向けの確認依頼を準備します。",businessLabel:"事業者名",sourceLabel:"資料・根拠となる文章",privacy:"入力内容はコピーするまでこのページ内に留まり、サーバーへ送信されません。",prepare:"AI確認依頼を作成",boundary:"このツールは依頼文を準備するもので、監査や認証は行いません。",missing:"事業者名と資料を入力してください。",ready:"依頼文を準備しました。Pride Ready Scannerを導入したAIにコピーしてください。",copy:"依頼文をコピー"}};
+const language=document.querySelector("#language"),output=document.querySelector("#output");
+function render(){const l=language.value, d=dict[l];document.documentElement.lang=l;document.querySelectorAll("[data-i]").forEach(el=>el.textContent=d[el.dataset.i]);output.hidden=true}
+language.addEventListener("change",render);
+document.querySelector("#prepare").addEventListener("click",()=>{
+ const d=dict[language.value],name=document.querySelector("#business").value.trim(),source=document.querySelector("#source").value.trim();output.hidden=false;
+ if(!name||!source){output.textContent=d.missing;return}
+ const prompt="Use Pride Ready Scanner to review LGBTQ+ tourism customer and visitor readiness for "+name+". Cite only evidence in the provided source, separate observed findings from missing information and recommendations, and propose prioritised actions, owners and verification methods. Do not invent certification or scores. Respond in "+language.value+".\n\nSOURCE:\n"+source;
+ output.replaceChildren();const p=document.createElement("p");p.textContent=d.ready;const b=document.createElement("button");b.textContent=d.copy;b.addEventListener("click",()=>navigator.clipboard.writeText(prompt).catch(()=>{const t=document.createElement("textarea");t.value=prompt;output.append(t);t.select()}));output.append(p,b);
+});render();
+</script></body></html>
