@@ -1,0 +1,18 @@
+# Pride Ready Scanner
+
+> Pride Ready Scanner helps your chosen AI review LGBTQ+ business readiness from existing websites and documents, linking findings to evidence and proposing practical next actions.
+
+Maintained by Pride Ready Asia Co., Ltd.. Portable Edition 1.14.0; private preview. Updated 2026-12-02.
+This index describes public product information. Account services, official downloads and saved reports have separate access requirements. The host application supplies the AI model and source-reading tools.
+
+## Product and installation
+
+- [Product overview and installation](https://pride-ready-scanner-intelligence.jollibear.chatgpt.site/ai.md): Capabilities, website/document workflow, supported host formats, account requirements and current limits.
+- [Complete public documentation](https://pride-ready-scanner-intelligence.jollibear.chatgpt.site/llms-full.txt): Product description and detailed installation instructions in one text response.
+- [Public product JSON](https://pride-ready-scanner-intelligence.jollibear.chatgpt.site/ai.json): Versioned product facts and compatibility metadata; not an executable plugin manifest.
+- [Human-readable product page](https://pride-ready-scanner-intelligence.jollibear.chatgpt.site/ai): The same product information as a public web page.
+
+## GitHub
+
+- [Official documentation repository](https://github.com/jolliibear/pride-ready-scanner): Public product and installation documentation.
+
