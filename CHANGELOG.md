@@ -1,5 +1,9 @@
 # Release notes
 
+## Portable edition 1.14.1 — 3 December 2026
+
+- Added Thai and English Treg searches for company filings, official news, campaigns and independent coverage. Preserved original links, search coverage and claim provenance.
+
 ## Public documentation — 2 December 2026
 
 - Added a product explanation for people and AI readers, public Markdown and JSON descriptions, a documentation index and a sitemap.

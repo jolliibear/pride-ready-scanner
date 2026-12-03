@@ -1,10 +1,10 @@
 # Install Pride Ready Scanner
 
-Portable edition **1.14.0**. This guide describes the official private-preview packages available through the [Pride Ready start page](https://pride-ready-scanner-intelligence.jollibear.chatgpt.site/start).
+Portable edition **1.14.1**. This guide describes the official private-preview packages available through the [Pride Ready start page](https://pride-ready-scanner-intelligence.jollibear.chatgpt.site/start).
 
 ## Get the official package
 
-Sign in, join Pride Ready and use the download available to your account. The full package is named `Pride_Ready_Scanner_1.14.0_Portable.zip`; the separate Claude upload package is `Pride_Ready_Scanner_1.14.0_Claude_Skill.zip`.
+Sign in, join Pride Ready and use the download available to your account. The full package is named `Pride_Ready_Scanner_1.14.1_Portable.zip`; the separate Claude upload package is `Pride_Ready_Scanner_1.14.1_Claude_Skill.zip`.
 
 Keep the complete extracted folder together. The local MCP runtime requires Python 3.10 or later. Your AI host provides the model and the ability to read your website or document.
 
@@ -44,7 +44,7 @@ On Windows, use the Python command installed on that computer. Native descriptor
 
 ## Claude Custom Skills
 
-Upload `Pride_Ready_Scanner_1.14.0_Claude_Skill.zip` through the host's Custom Skills controls, then enable it. Enable code execution where required by that host. This package contains one Skill root and its references; this route does not start a local stdio process in the browser.
+Upload `Pride_Ready_Scanner_1.14.1_Claude_Skill.zip` through the host's Custom Skills controls, then enable it. Enable code execution where required by that host. This package contains one Skill root and its references; this route does not start a local stdio process in the browser.
 
 ## Try a real source
 

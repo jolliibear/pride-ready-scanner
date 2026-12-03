@@ -6,8 +6,8 @@ Pride Ready Scanner helps your chosen AI review LGBTQ+ business readiness from e
 
 Canonical page: https://pride-ready-scanner-intelligence.jollibear.chatgpt.site/ai
 Maintainer: Pride Ready Asia Co., Ltd.
-Version: 1.14.0
-Updated: 2026-12-02
+Version: 1.14.1
+Updated: 2026-12-03
 Release: private preview
 
 ## What it does
@@ -73,7 +73,7 @@ The portable package contains 4 Skills and 29 knowledge modules. Your selected A
 
 ## Access, scope and current limits
 
-- รุ่น 1.14.0 อยู่ใน private preview: สมัครสมาชิกก่อนดาวน์โหลดแพ็กเกจทางการและส่งออกคำขอสแกนหรือรายงานเป็น Markdown การดาวน์โหลดปลั๊กอินต้องอยู่ในสิทธิ์ preview ของบัญชีด้วย ส่วนเอกสารผลิตภัณฑ์สาธารณะอ่านได้โดยไม่สมัครสมาชิก
+- รุ่น 1.14.1 อยู่ใน private preview: สมัครสมาชิกก่อนดาวน์โหลดแพ็กเกจทางการและส่งออกคำขอสแกนหรือรายงานเป็น Markdown การดาวน์โหลดปลั๊กอินต้องอยู่ในสิทธิ์ preview ของบัญชีด้วย ส่วนเอกสารผลิตภัณฑ์สาธารณะอ่านได้โดยไม่สมัครสมาชิก
 - เว็บใช้ Sign in with ChatGPT ในระบบบัญชีปัจจุบัน ส่วน AI ที่ใช้ทำงานหลังติดตั้งเลือกได้แยกกัน
 - ตัว Portable core ใช้โมเดลและเครื่องมืออ่านแหล่งข้อมูลของ AI host ไม่ต้องเพิ่ม model API key ของค่ายอื่น และทำงานหลักได้โดยไม่เชื่อมกล่องรับรายงานส่วนกลาง
 - local MCP server ไม่ดึงเว็บไซต์เองและไม่อ่านไฟล์ใดก็ได้บนเครื่อง AI host เป็นผู้เปิดแหล่งข้อมูลที่ผู้ใช้ให้และส่งข้อมูลที่เลือกไปตรวจ

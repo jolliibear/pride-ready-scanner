@@ -6,7 +6,7 @@ Pride Ready Scanner helps business owners and leadership teams review how their 
 
 **ภาษาไทย:** นำเว็บไซต์หรือเอกสารที่ธุรกิจมีอยู่มาให้ AI ช่วยทบทวนความพร้อมในการดูแลลูกค้า ผู้มาเยือน และบุคลากร LGBTQ+ แล้วรับข้อค้นพบที่ย้อนกลับไปดูหลักฐานได้ พร้อมข้อเสนอปรับปรุงและสิ่งที่ทีมควรตรวจต่อ
 
-Maintained by **Pride Ready Asia Co., Ltd.** Current portable edition: **1.14.0 · private preview**. Documentation updated: **2 December 2026**.
+Maintained by **Pride Ready Asia Co., Ltd.** Current portable edition: **1.14.1 · private preview**. Documentation updated: **3 December 2026**.
 
 [Product and AI documentation](https://pride-ready-scanner-intelligence.jollibear.chatgpt.site/ai) · [Start and account access](https://pride-ready-scanner-intelligence.jollibear.chatgpt.site/start) · [Installation guide](INSTALL.md) · [Machine-readable product facts](capabilities.json)
 
@@ -19,6 +19,8 @@ Maintained by **Pride Ready Asia Co., Ltd.** Current portable edition: **1.14.0 
 Your chosen AI application reads the source with the tools available in that session. Follow-up questions are for material gaps in the evidence.
 
 The actual analysis happens in that AI host. The website provides product information, account access, downloads and an optional report inbox. Its illustrative examples are synthetic, not live scans. The AI host's own processing and retention policies apply; using your chosen AI does not by itself mean the work stays on your device.
+
+For web scans, a connected Treg account can discover 56-1 One Reports, company news, campaigns and independent reporting. The AI reads original sources and attributes each claim to its issuer, period and branch where available.
 
 ## What you receive
 
@@ -85,6 +87,6 @@ The website and these files describe the same product. They do not contain priva
 
 ## Verification and release notes
 
-The 1.14.0 package has passed checks of extracted archive contents, native manifest path expansion, the actual Python MCP process, reference containment, report validation and account download gates. Installation through every provider's live application interface has not been tested end to end. See [CHANGELOG.md](CHANGELOG.md).
+The 1.14.1 package has passed checks of extracted archive contents, native manifest path expansion, the actual Python MCP process, reference containment, report validation and account download gates. Installation through every provider's live application interface has not been tested end to end. See [CHANGELOG.md](CHANGELOG.md).
 
 Copyright © 2026 Pride Ready Asia Co., Ltd. Product names and the restricted plugin payload remain subject to their existing rights and licence terms. Public documentation does not grant access to private services or an open-source licence to the product.

@@ -2,7 +2,7 @@
 
 > Pride Ready Scanner helps your chosen AI review LGBTQ+ business readiness from existing websites and documents, linking findings to evidence and proposing practical next actions.
 
-Maintained by Pride Ready Asia Co., Ltd.. Portable Edition 1.14.0; private preview. Updated 2026-12-02.
+Maintained by Pride Ready Asia Co., Ltd.. Portable Edition 1.14.1; private preview. Updated 2026-12-03.
 This index describes public product information. Account services, official downloads and saved reports have separate access requirements. The host application supplies the AI model and source-reading tools.
 
 ## Product and installation

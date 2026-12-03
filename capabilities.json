@@ -2,12 +2,12 @@
   "format": "pride-ready-public-product",
   "formatVersion": "1.0",
   "name": "Pride Ready Scanner",
-  "version": "1.14.0",
+  "version": "1.14.1",
   "owner": "Pride Ready Asia Co., Ltd.",
   "summary": "ให้ AI ที่คุณใช้ช่วยทบทวนความพร้อมของธุรกิจต่อคน LGBTQ+ จากเว็บไซต์และเอกสารที่มีอยู่",
   "description": "Pride Ready Scanner นำวิธีทำงานและความรู้เรื่อง LGBTQ+ ไปใช้ใน AI ของคุณ เพื่อทบทวนเว็บไซต์ นโยบาย และเอกสารบริการ เชื่อมข้อค้นพบกับหลักฐาน ระบุสิ่งที่ยังต้องตรวจ และเสนอสิ่งที่ทีมควรปรับปรุงพร้อมผู้รับผิดชอบและวิธีตรวจผล",
   "summaryEn": "Pride Ready Scanner helps your chosen AI review LGBTQ+ business readiness from existing websites and documents, linking findings to evidence and proposing practical next actions.",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "releaseStatus": "private-preview",
   "package": {
     "skills": 4,
@@ -122,7 +122,7 @@
     }
   ],
   "boundaries": [
-    "รุ่น 1.14.0 อยู่ใน private preview: สมัครสมาชิกก่อนดาวน์โหลดแพ็กเกจทางการและส่งออกคำขอสแกนหรือรายงานเป็น Markdown การดาวน์โหลดปลั๊กอินต้องอยู่ในสิทธิ์ preview ของบัญชีด้วย ส่วนเอกสารผลิตภัณฑ์สาธารณะอ่านได้โดยไม่สมัครสมาชิก",
+    "รุ่น 1.14.1 อยู่ใน private preview: สมัครสมาชิกก่อนดาวน์โหลดแพ็กเกจทางการและส่งออกคำขอสแกนหรือรายงานเป็น Markdown การดาวน์โหลดปลั๊กอินต้องอยู่ในสิทธิ์ preview ของบัญชีด้วย ส่วนเอกสารผลิตภัณฑ์สาธารณะอ่านได้โดยไม่สมัครสมาชิก",
     "เว็บใช้ Sign in with ChatGPT ในระบบบัญชีปัจจุบัน ส่วน AI ที่ใช้ทำงานหลังติดตั้งเลือกได้แยกกัน",
     "ตัว Portable core ใช้โมเดลและเครื่องมืออ่านแหล่งข้อมูลของ AI host ไม่ต้องเพิ่ม model API key ของค่ายอื่น และทำงานหลักได้โดยไม่เชื่อมกล่องรับรายงานส่วนกลาง",
     "local MCP server ไม่ดึงเว็บไซต์เองและไม่อ่านไฟล์ใดก็ได้บนเครื่อง AI host เป็นผู้เปิดแหล่งข้อมูลที่ผู้ใช้ให้และส่งข้อมูลที่เลือกไปตรวจ",
